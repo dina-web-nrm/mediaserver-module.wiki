@@ -9,4 +9,4 @@
 [apiary](https://apiary.io/)
 
 ## Using travis for Continuous Integration (CI)
-https://travis-ci.com/getting_started
+[travis](https://travis-ci.org/)
