@@ -2,7 +2,9 @@ Start up with the proxy-server:
 
 # The form:
 https://api.nrm.se/MediaServerResteasy/
-* Post till 'media/load' (Module 'Web' - klassen se.nrm.bio.mediaserver.rs.MediaResourceForm)
+* Post till 'media/load' 
+* Module 'Web' -
+* klassen se.nrm.bio.mediaserver.rs.MediaResourceForm)
 
 # The licenses registered in the LIC-table:
 https://api.nrm.se/MediaServerResteasy/media/admin/licenses
