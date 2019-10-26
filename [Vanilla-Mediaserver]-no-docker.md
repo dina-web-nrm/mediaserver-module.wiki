@@ -62,16 +62,16 @@ curl -H "Accept: application/json" -H "Content-type: application/json" -X POST -
 The log from the wildfly-server : class se.nrm.bio.mediaserver.rs.MediaResourceForm
 
 ```
-00:51:45,691 INFO  [se.nrm.bio.mediaserver.rs.MediaResourceForm] (default task-4) in POST -> /media using multiform 
+01:08:19,332 INFO  [se.nrm.bio.mediaserver.rs.NewMediaResourceForm] (default task-6) in POST -> /media using multiform (base64)
 ```
 
-##  Method 'createNewFile'
+##  Method 'public Response createMedia(FileUploadJSON form)'
 
 ```
  @POST
-    @Path("load")
-    @Consumes(MediaType.MULTIPART_FORM_DATA)
-    @Produces(MediaType.TEXT_PLAIN)
-    public Response createNewFile(@MultipartForm FileUploadForm form) throws IOException {
-        logger.info("in POST -> /load using multiform ");
+ @Path("")
+ @Consumes(MediaType.APPLICATION_JSON)
+ @Produces(MediaType.APPLICATION_JSON)
+ public Response createMedia(FileUploadJSON form) {
+        logger.info("in POST -> /media using multiform (base64)");
 ```
