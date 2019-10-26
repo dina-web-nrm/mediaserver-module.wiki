@@ -1,0 +1,1 @@
+![Media-naturforskaren](https://archive.org/download/media-admin-interface/media-admin-interface.png)
