@@ -59,13 +59,14 @@ curl -H "Accept: application/json" -H "Content-type: application/json" -X POST -
 }
 ```
 
-The log from the wildfly-server : class se.nrm.bio.mediaserver.rs.MediaResourceForm
+### The log from the wildfly-server 
+
 
 ```
 01:08:19,332 INFO  [se.nrm.bio.mediaserver.rs.NewMediaResourceForm] (default task-6) in POST -> /media using multiform (base64)
 ```
 
-##  Method 'public Response createMedia(FileUploadJSON form)'
+###  Method 'public Response createMedia(FileUploadJSON form)'
 
 ```
  @POST
