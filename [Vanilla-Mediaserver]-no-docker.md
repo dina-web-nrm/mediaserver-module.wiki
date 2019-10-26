@@ -64,3 +64,14 @@ The log from the wildfly-server : class se.nrm.bio.mediaserver.rs.MediaResourceF
 ```
 00:51:45,691 INFO  [se.nrm.bio.mediaserver.rs.MediaResourceForm] (default task-4) in POST -> /media using multiform 
 ```
+
+##  Method 'createNewFile'
+
+```
+ @POST
+    @Path("load")
+    @Consumes(MediaType.MULTIPART_FORM_DATA)
+    @Produces(MediaType.TEXT_PLAIN)
+    public Response createNewFile(@MultipartForm FileUploadForm form) throws IOException {
+        logger.info("in POST -> /load using multiform ");
+```
