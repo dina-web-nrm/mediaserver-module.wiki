@@ -47,5 +47,20 @@ deploy:
 
 **From your local machine**
 
+```
+$ git config --global push.followTags true
+$ git tag -a v3.1.vega -m "testing "
+$ git push --tags
+```
 
+**if OK, travis says** 
 
+```
+Logged in as Ingi Erli
+Deploying to repo: dina-web-nrm/mediaserver-module
+Current tag is: v3.1.vega
+Setting target_commitish to 4a10fcab0f91732366fc3d63a530adb665caa6ee
+Preparing deploy
+Deploying application
+Done. Your build exited with 0.
+```
