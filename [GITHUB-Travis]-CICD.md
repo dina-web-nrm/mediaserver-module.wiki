@@ -45,5 +45,7 @@ deploy:
     tags: true
 ```
 
+**From your local machine**
+
 
 
