@@ -24,7 +24,7 @@ verify the link between travis and github.
 - Create 'HEMLIGT' and paste the 'github token' from above
 3. press 'Add'
 
-**.travis.yml**
+**.travis.yml** (use quotes around the variable $HEMLIGT !?)
 
 ```
 language: java
