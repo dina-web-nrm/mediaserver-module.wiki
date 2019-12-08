@@ -23,3 +23,27 @@ verify the link between travis and github.
 2. 'Environment Variables'
 - Create 'HEMLIGT' and paste the 'github token' from above
 3. press 'Add'
+
+**.travis.yml**
+
+```
+language: java
+jdk:
+- openjdk8
+script: mvn clean install
+deploy:
+  provider: releases
+  skip_cleanup: true
+  api_key:
+    secure: "$HEMLIGT"
+  file_glob: true
+  file: ear/target/mediaserver-ear.ear
+  overwrite: true
+  on:
+    repo: dina-web-nrm/mediaserver-module
+    all_branches: true
+    tags: true
+```
+
+
+
